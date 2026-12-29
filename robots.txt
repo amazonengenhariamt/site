@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amazonengenhariamt.com.br/sitemap.xml
